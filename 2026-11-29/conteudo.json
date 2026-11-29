@@ -1,0 +1,125 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "TESTE ANTES DA COLA",
+    "titulo1": "Antes de colar,",
+    "titulo2": "teste tudo.",
+    "texto": "Imagem, touch, sensor e câmera frontal. Com a tela só encaixada.",
+    "ilustracao": "numero",
+    "numero": "4",
+    "numeroLegenda": "testes que evitam abrir<br>o iPhone de novo",
+    "selos": [
+      "IMAGEM",
+      "TOUCH",
+      "SENSOR",
+      "CÂMERA"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "DOMINGO, ALAGOAS",
+      "titulo1": "Bom domingo,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre o teste que vem antes da cola.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você testa",
+      "titulo2": "antes de colar?",
+      "texto": "Sempre, às vezes ou só depois que fecha? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Tela encaixada,",
+      "titulo2": "agora testa.",
+      "texto": "No post de hoje: 4 testes antes de colar a tela.",
+      "ilustracao": "lista",
+      "itens": [
+        "Imagem e brilho",
+        "Touch na tela toda",
+        "Sensor e câmera"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo,<br>Palmeira dos Índios...<br><span style='color:#3D7BFF'>conta pra gente<br>no direct</span>",
+      "texto": "A gente quer conhecer quem conserta iPhone em todo canto de AL.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tres",
+      "botao": "LINK NA BIO",
+      "estilo": "azul"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, JÁ TE ACONTECEU?",
+        "titulo": [
+          "Colou a tela e",
+          "*o touch falhou?*"
+        ],
+        "texto": "Agora é abrir de novo e torcer pra não quebrar.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "O SEGREDO",
+        "titulo": [
+          "Testa com a tela",
+          "*só encaixada.*"
+        ],
+        "texto": "Conector no lugar, liga o aparelho, e só cola depois.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "4 testes",
+          "*antes da cola:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Imagem e brilho",
+          "Touch na tela toda",
+          "Sensor de proximidade",
+          "Câmera frontal"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou e passou?",
+          "*Agora cola.*"
+        ],
+        "texto": "Cliente sai satisfeito e o iPhone não volta.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
