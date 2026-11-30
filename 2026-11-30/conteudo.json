@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "TAMPAS TRASEIRAS",
+    "titulo1": "Traseira trincada",
+    "titulo2": "também é serviço.",
+    "texto": "Troca de tampa traseira: o cliente sai com o iPhone renovado.",
+    "ilustracao": "tampas",
+    "selos": [
+      "SEM CACO",
+      "SEM SUJEIRA",
+      "MAIS VALOR"
+    ],
+    "rodape": "TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEGUNDA, ALAGOAS",
+      "titulo1": "Segunda na",
+      "titulo2": "bancada!",
+      "texto": "Hoje o assunto é a traseira trincada que chega todo dia.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você oferece",
+      "titulo2": "a troca?",
+      "texto": "Chegou iPhone com a traseira trincada: você oferece a troca da tampa? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Traseira trincada",
+      "titulo2": "tem solução.",
+      "texto": "No post de hoje: 3 motivos para oferecer a troca.",
+      "ilustracao": "lista",
+      "itens": [
+        "Vidro que não solta caco",
+        "Sujeira não entra",
+        "iPhone vale mais"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Passa pra frente",
+      "titulo2": "pro colega.",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Conhece um técnico<br>em Maceió, Arapiraca<br>ou Penedo?<br><span style='color:#3D7BFF'>compartilha este<br>story com ele</span>",
+      "texto": "Quanto mais técnico de AL por aqui, melhor fica a troca de dica.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tampa?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Tampas traseiras, displays e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tampas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, PRESTA ATENÇÃO",
+        "titulo": [
+          "Traseira trincada",
+          "*é só estética?*"
+        ],
+        "texto": "Muito cliente acha que sim. E deixa como está.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NA REAL",
+        "titulo": [
+          "Trinca solta caco",
+          "*e junta sujeira.*"
+        ],
+        "texto": "Caco corta a mão e a sujeira entra pelas trincas.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 motivos",
+          "*para trocar:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Mão do cliente protegida",
+          "Sujeira fora do aparelho",
+          "iPhone vale mais na revenda"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Oferece a troca",
+          "*da tampa.*"
+        ],
+        "texto": "Serviço a mais para você, iPhone renovado para o cliente.",
+        "visual": "tampas"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tampa?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Tampas, displays e componentes para iPhone"
+    }
+  }
+}
