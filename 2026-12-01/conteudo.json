@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "DIAGNÓSTICO NA BANCADA",
+    "titulo1": "Linha na tela:",
+    "titulo2": "é tela ou placa?",
+    "texto": "Antes de condenar a placa, teste com uma tela boa só encaixada.",
+    "ilustracao": "pergunta",
+    "selos": [
+      "TELA BOA",
+      "CONECTOR",
+      "FLEX"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "TERÇA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre linha na tela: tela ou placa?",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Linha na tela,",
+      "titulo2": "o que você faz?",
+      "texto": "Troca a tela direto ou testa com outra antes? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Tela ou placa?",
+      "titulo2": "Testa antes.",
+      "texto": "No post de hoje: 3 passos antes de dar o diagnóstico.",
+      "ilustracao": "lista",
+      "itens": [
+        "Tela boa encaixada",
+        "Conector limpo",
+        "Flex sem dobra"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um amigo",
+      "titulo2": "técnico de AL!",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo,<br>Palmeira dos Índios...<br><span style='color:#3D7BFF'>compartilha com<br>quem é da bancada</span>",
+      "texto": "Dica boa é pra passar pra frente.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, JÁ TE ACONTECEU?",
+        "titulo": [
+          "Linha na tela.",
+          "*É tela ou placa?*"
+        ],
+        "texto": "Diagnóstico errado é peça errada e cliente bravo.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O TESTE",
+        "titulo": [
+          "Encaixa uma",
+          "*tela boa.*"
+        ],
+        "texto": "Sem colar. Liga o aparelho e olha a imagem.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 passos",
+          "*antes do diagnóstico:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Tela boa encaixada",
+          "Conector limpo e seco",
+          "Flex sem dobra"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Sumiu a linha?",
+          "*Era a tela.*"
+        ],
+        "texto": "Aí sim, peça certa e serviço sem retrabalho.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
