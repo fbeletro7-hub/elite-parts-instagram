@@ -1,0 +1,121 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "CUIDADO NA BANCADA",
+    "titulo1": "Parafuso trocado",
+    "titulo2": "estraga a tela.",
+    "texto": "Parafuso maior no lugar errado pode marcar a tela ou danificar a placa.",
+    "ilustracao": "tres",
+    "selos": [
+      "EM ORDEM",
+      "TAMANHO CERTO",
+      "APERTO LEVE"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUARTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre um detalhe pequeno: os parafusos.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já trocou",
+      "titulo2": "parafuso?",
+      "texto": "Já viu mancha na tela por parafuso no lugar errado? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 cuidados",
+      "titulo2": "com parafuso.",
+      "texto": "No post de hoje: o que fazer pra não estragar a tela nova.",
+      "ilustracao": "lista",
+      "itens": [
+        "Guarde em ordem",
+        "Tamanho certo",
+        "Aperto leve"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió? Arapiraca?<br>Penedo? Rio Largo?<br>Palmeira dos Índios?<br><span style='color:#3D7BFF'>responde no direct</span>",
+      "texto": "Queremos conhecer a bancada de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "azul"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, CUIDADO",
+        "titulo": [
+          "Tela nova",
+          "*com mancha?*"
+        ],
+        "texto": "Pode ter sido um parafuso no lugar errado.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "Parafuso maior",
+          "*fura por baixo.*"
+        ],
+        "texto": "Marca a tela ou danifica a placa sem você ver.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 cuidados",
+          "*com parafuso:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Guarde em ordem",
+          "Tamanho certo",
+          "Aperto leve"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Cada um no seu",
+          "*lugar.*"
+        ],
+        "texto": "Tela nova inteira e cliente sem voltar.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
