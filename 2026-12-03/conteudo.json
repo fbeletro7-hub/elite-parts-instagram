@@ -1,0 +1,126 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "SENSOR DE PROXIMIDADE",
+    "titulo1": "Tela não apaga",
+    "titulo2": "na ligação?",
+    "texto": "Cliente encosta o rosto e a orelha aperta a tela. Confira o sensor.",
+    "ilustracao": "lista",
+    "itens": [
+      "Flex do sensor inteiro",
+      "Peças do topo no lugar",
+      "Teste com ligação"
+    ],
+    "selos": [
+      "FLEX",
+      "TOPO",
+      "LIGAÇÃO"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUINTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre o sensor de proximidade depois da troca.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Cliente voltou",
+      "titulo2": "por isso?",
+      "texto": "Já teve iPhone que não apagava a tela na ligação depois da troca? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 pontos",
+      "titulo2": "do sensor.",
+      "texto": "No post de hoje: o que conferir antes de fechar o iPhone.",
+      "ilustracao": "lista",
+      "itens": [
+        "Flex inteiro",
+        "Topo no lugar",
+        "Teste a ligação"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "ASSISTÊNCIA EM ALAGOAS",
+      "titulo1": "Tem assistência",
+      "titulo2": "em Alagoas?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>marca a gente<br>nos seus stories</span>",
+      "texto": "A gente reposta a bancada de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "azul"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Tela não apaga",
+          "*na ligação?*"
+        ],
+        "texto": "A orelha do cliente aperta a tela no meio da chamada.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "Sensor de",
+          "*proximidade.*"
+        ],
+        "texto": "Flex dobrado ou peça do topo fora do lugar.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 pontos",
+          "*pra conferir:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Flex inteiro",
+          "Topo no lugar",
+          "Teste a ligação"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou a ligação?",
+          "*Agora fecha.*"
+        ],
+        "texto": "Cliente satisfeito e sem retorno.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
