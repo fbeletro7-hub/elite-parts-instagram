@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "TAMPAS PARA IPHONE",
+    "titulo1": "Vai pedir tampa?",
+    "titulo2": "Confere isso antes.",
+    "texto": "Modelo e cor errados viram retrabalho.",
+    "ilustracao": "tampas",
+    "selos": [
+      "MODELO",
+      "COR",
+      "CÂMERA"
+    ],
+    "rodape": "TAMPAS TRASEIRAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEXTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre como pedir a tampa traseira certa de primeira.",
+      "ilustracao": "tres",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já pediu tampa",
+      "titulo2": "da cor errada?",
+      "texto": "Ou do modelo errado? Conta no direct como foi.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 pontos",
+      "titulo2": "da tampa.",
+      "texto": "No post de hoje: o que conferir antes de pedir a traseira.",
+      "ilustracao": "lista",
+      "itens": [
+        "Modelo exato",
+        "Cor confirmada",
+        "Recorte da câmera"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Técnico de",
+      "titulo2": "Alagoas?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Manda no direct<br>sua cidade e<br><span style='color:#3D7BFF'>o modelo que mais<br>troca tampa</span>",
+      "texto": "Maceió, Arapiraca, Penedo, Palmeira dos Índios...",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tampa?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Tampas traseiras, displays e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Pediu a tampa",
+          "*e não serviu?*"
+        ],
+        "texto": "Recorte da câmera diferente ou cor errada: retrabalho.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Modelo",
+          "*parecido.*"
+        ],
+        "texto": "13 e 13 Pro têm câmeras diferentes. A tampa também.",
+        "visual": "tampas"
+      },
+      {
+        "etiqueta": "ANTES DE PEDIR",
+        "titulo": [
+          "3 pontos",
+          "*pra conferir:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Modelo exato",
+          "Cor confirmada",
+          "Recorte da câmera"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Pedido certo,",
+          "*tampa certa.*"
+        ],
+        "texto": "Sem retrabalho e cliente satisfeito.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tampa?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Tampas, displays e componentes para iPhone"
+    }
+  }
+}
