@@ -1,0 +1,123 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "CUIDADO NA BANCADA",
+    "titulo1": "Tela parada",
+    "titulo2": "também quebra.",
+    "texto": "Guardada do jeito errado, a tela estraga antes da troca.",
+    "ilustracao": "numero",
+    "numero": "3",
+    "numeroLegenda": "cuidados pra guardar<br>a tela na bancada",
+    "selos": [
+      "EMBALAGEM",
+      "SEM PESO",
+      "SEM CALOR"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "DOMINGO, ALAGOAS",
+      "titulo1": "Bom domingo,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre como guardar a tela até a hora da troca.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já achou tela",
+      "titulo2": "trincada na gaveta?",
+      "texto": "Antes mesmo de usar? Conta no direct como foi.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 cuidados",
+      "titulo2": "com a tela.",
+      "texto": "No post de hoje: como guardar a tela até a troca.",
+      "ilustracao": "lista",
+      "itens": [
+        "Na embalagem até a hora",
+        "Nada em cima",
+        "Longe de calor e umidade"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "MARCA UM AMIGO",
+      "titulo1": "Marca um",
+      "titulo2": "técnico de AL",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Compartilha com<br>aquele colega que<br><span style='color:#3D7BFF'>guarda tela solta<br>na gaveta</span>",
+      "texto": "Maceió, Arapiraca, Rio Largo, Penedo...",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Tela nova",
+          "*trincada na gaveta?*"
+        ],
+        "texto": "Nem chegou a ir pro aparelho e já virou prejuízo.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Guardada",
+          "*do jeito errado.*"
+        ],
+        "texto": "Solta, com peso em cima ou perto do calor.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "COMO GUARDAR",
+        "titulo": [
+          "3 cuidados",
+          "*na bancada:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Na embalagem até a hora",
+          "Nada em cima",
+          "Longe de calor e umidade"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Tela guardada,",
+          "*tela inteira.*"
+        ],
+        "texto": "Chega perfeita na hora da troca.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
