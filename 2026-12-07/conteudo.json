@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "SERVIÇO NA BANCADA",
+    "titulo1": "Lente trincada",
+    "titulo2": "não é só estética.",
+    "texto": "A trinca borra a foto e deixa entrar poeira e umidade.",
+    "ilustracao": "tampas",
+    "selos": [
+      "FOTO EMBAÇADA",
+      "POEIRA",
+      "UMIDADE"
+    ],
+    "rodape": "COMPONENTES PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEGUNDA, ALAGOAS",
+      "titulo1": "Boa semana,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre a lente da câmera trincada.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você oferece",
+      "titulo2": "troca de lente?",
+      "texto": "Ou o cliente sai só com a tela trocada? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Lente trincada",
+      "titulo2": "tem que trocar.",
+      "texto": "No post de hoje: por que vale oferecer a troca.",
+      "ilustracao": "lista",
+      "itens": [
+        "Foto embaçada",
+        "Poeira no sensor",
+        "Umidade entrando"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>responde no direct<br>com a sua cidade</span>",
+      "texto": "Queremos conhecer as assistências de Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de peça?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Foto embaçada",
+          "*no iPhone?*"
+        ],
+        "texto": "Antes de culpar a câmera, olha o vidro da lente.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Lente",
+          "*trincada.*"
+        ],
+        "texto": "Uma trinca pequena já espalha a luz e borra a foto.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "E NÃO PARA AÍ",
+        "titulo": [
+          "Trinca aberta",
+          "*deixa entrar:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Poeira no sensor",
+          "Umidade",
+          "Mais estrago depois"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Trocou a lente,",
+          "*foto nítida.*"
+        ],
+        "texto": "Serviço rápido que o cliente vê na hora.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de peça?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
