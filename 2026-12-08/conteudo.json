@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "DICA DE BANCADA",
+    "titulo1": "Abriu a tela",
+    "titulo2": "e rasgou o flex?",
+    "texto": "O flex rasga na abertura, não na montagem. Três cuidados resolvem.",
+    "ilustracao": "tres",
+    "selos": [
+      "LADO CERTO",
+      "SEM FORÇAR",
+      "BATERIA FORA"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "TERÇA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre o flex que rasga na hora de abrir a tela.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já rasgou",
+      "titulo2": "um flex?",
+      "texto": "Abrindo a tela, puxou demais e foi. Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Flex inteiro",
+      "titulo2": "na abertura.",
+      "texto": "No post de hoje: 3 cuidados antes de abrir a tela.",
+      "ilustracao": "lista",
+      "itens": [
+        "Abre pelo lado certo",
+        "Não força o ângulo",
+        "Bateria desconectada"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um",
+      "titulo2": "amigo técnico",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Palmeira, Rio Largo...<br><span style='color:#3D7BFF'>manda essa dica<br>pro colega de AL</span>",
+      "texto": "Compartilha o post com quem vive na bancada.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Abriu a tela",
+          "*e o flex rasgou?*"
+        ],
+        "texto": "O estrago acontece na abertura, não na montagem.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Abriu pelo",
+          "*lado errado.*"
+        ],
+        "texto": "A tela abre como um livro, para o lado dos flexes.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "ANTES DE ABRIR",
+        "titulo": [
+          "3 cuidados",
+          "*na abertura:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Lado certo",
+          "Sem forçar o ângulo",
+          "Bateria desconectada"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Abriu com calma,",
+          "*flex inteiro.*"
+        ],
+        "texto": "Tela nova encaixa de primeira.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
