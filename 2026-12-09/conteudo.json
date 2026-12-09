@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "DICA DE BANCADA",
+    "titulo1": "Câmera frontal",
+    "titulo2": "embaçada?",
+    "texto": "Depois da troca de tela, a foto de selfie saiu leitosa. Quase sempre é sujeira ou cola na frente da lente.",
+    "ilustracao": "pergunta",
+    "selos": [
+      "LENTE LIMPA",
+      "SEM COLA NO TOPO",
+      "TESTE DE SELFIE"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUARTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre a selfie que sai embaçada depois da troca da tela.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Cliente voltou",
+      "titulo2": "por selfie ruim?",
+      "texto": "Trocou a tela e a câmera frontal ficou leitosa. Já aconteceu? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Selfie nítida",
+      "titulo2": "depois da troca.",
+      "texto": "No post de hoje: 3 cuidados antes de fechar o aparelho.",
+      "ilustracao": "lista",
+      "itens": [
+        "Lente da frontal limpa",
+        "Sem cola na área do topo",
+        "Selfie de teste antes de fechar"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>responde no direct<br>com a sua cidade</span>",
+      "texto": "Queremos conhecer quem vive na bancada em Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tela",
+          "*e a selfie embaçou?*"
+        ],
+        "texto": "A câmera frontal não estragou. Tem algo na frente dela.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Sujeira ou cola",
+          "*na frente da lente.*"
+        ],
+        "texto": "Digital, poeira ou cola no topo deixam a foto leitosa.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "ANTES DE FECHAR",
+        "titulo": [
+          "3 cuidados",
+          "*no topo da tela:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Lente limpa",
+          "Sem cola no topo",
+          "Selfie de teste"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou a selfie,",
+          "*agora fecha.*"
+        ],
+        "texto": "Cliente sai satisfeito e não volta.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
