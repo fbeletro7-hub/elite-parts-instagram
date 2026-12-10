@@ -1,0 +1,121 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "DICA DE BANCADA",
+    "titulo1": "Tela levantando?",
+    "titulo2": "Olhe a bateria.",
+    "texto": "Nem sempre é cola fraca: pode ser bateria estufada.",
+    "ilustracao": "um",
+    "selos": [
+      "SEM FURAR",
+      "SEM APERTAR",
+      "BATERIA PRIMEIRO"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUINTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre a tela que levanta sozinha. Às vezes o problema está embaixo dela.",
+      "ilustracao": "tres",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Tela subindo",
+      "titulo2": "do nada?",
+      "texto": "Chegou iPhone com a tela levantada no canto. Você abre já olhando a bateria? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Tela levantando?",
+      "titulo2": "Olhe a bateria.",
+      "texto": "No post de hoje: 3 cuidados com bateria estufada.",
+      "ilustracao": "lista",
+      "itens": [
+        "Nunca furar nem dobrar",
+        "Abrir sem pressionar",
+        "Bateria antes da tela"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um amigo",
+      "titulo2": "técnico de AL",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Palmeira, Penedo...<br><span style='color:#3D7BFF'>compartilha essa dica<br>com quem vive na bancada</span>",
+      "texto": "Dica boa é a que chega em quem precisa.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "azul"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "A tela levantou",
+          "*sozinha?*"
+        ],
+        "texto": "Antes de culpar a cola, olhe o que está embaixo dela.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Bateria estufada",
+          "*empurra a tela.*"
+        ],
+        "texto": "Trocar só a tela não resolve. Ela vai levantar de novo.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 cuidados",
+          "*com a bateria:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Não furar",
+          "Abrir sem apertar",
+          "Bateria primeiro"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Bateria trocada,",
+          "*tela no lugar.*"
+        ],
+        "texto": "Serviço completo, cliente sem retorno.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
