@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "DICA DE BALCÃO",
+    "titulo1": "Cliente pediu tela?",
+    "titulo2": "Mostre as opções.",
+    "texto": "Explicar a diferença evita reclamação depois.",
+    "ilustracao": "lista",
+    "itens": [
+      "Incell: mais em conta",
+      "OLED: cor mais viva",
+      "O cliente escolhe"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEXTA, ALAGOAS",
+      "titulo1": "Sextou,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é de balcão: como apresentar as opções de tela para o cliente.",
+      "ilustracao": "pecas",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Seu cliente",
+      "titulo2": "sabe escolher?",
+      "texto": "Na hora do orçamento, você explica a diferença entre Incell e OLED? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Cliente pediu",
+      "titulo2": "tela? Explique.",
+      "texto": "No post de hoje: 3 pontos para fechar o orçamento sem dor de cabeça.",
+      "ilustracao": "lista",
+      "itens": [
+        "Incell: mais em conta",
+        "OLED: cor mais viva",
+        "O cliente escolhe"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Rio Largo, Penedo...<br><span style='color:#3D7BFF'>responde no direct<br>com a sua cidade</span>",
+      "texto": "Queremos conhecer quem faz a bancada de Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Incell ou OLED?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tres",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Cliente reclamou",
+          "*da tela nova?*"
+        ],
+        "texto": "Muitas vezes faltou explicar as opções antes do serviço.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "NO ORÇAMENTO",
+        "titulo": [
+          "Incell ou OLED:",
+          "*mostre os dois.*"
+        ],
+        "texto": "Cada um tem preço e resultado diferentes.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "EXPLIQUE ASSIM",
+        "titulo": [
+          "3 pontos",
+          "*no balcão:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Incell: mais em conta",
+          "OLED: cor mais viva",
+          "O cliente escolhe"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Cliente informado,",
+          "*cliente satisfeito.*"
+        ],
+        "texto": "Menos retorno e mais confiança na sua assistência.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
