@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "BANCADA ORGANIZADA",
+    "titulo1": "A tela acabou",
+    "titulo2": "na hora errada?",
+    "texto": "Bancada abastecida é cliente que não precisa esperar.",
+    "ilustracao": "pecas",
+    "selos": [
+      "MAIS PEDIDOS",
+      "INCELL / OLED",
+      "REPOSIÇÃO"
+    ],
+    "rodape": "DISPLAYS, TAMPAS E COMPONENTES"
+  },
+  "stories": [
+    {
+      "etiqueta": "SÁBADO, ALAGOAS",
+      "titulo1": "Bom sábado,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é de organização: como não ficar sem tela na hora do serviço.",
+      "ilustracao": "tampas",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já perdeu",
+      "titulo2": "serviço por isso?",
+      "texto": "Cliente chegou, a tela do modelo dele tinha acabado. Já aconteceu aí? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Bancada sem",
+      "titulo2": "tela? Evite.",
+      "texto": "No post de hoje: 3 passos para não ficar sem tela na hora do serviço.",
+      "ilustracao": "lista",
+      "itens": [
+        "Anote o que mais chega",
+        "Incell e OLED à parte",
+        "Peça antes de acabar"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Assistência",
+      "titulo2": "em Alagoas?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>marca a gente<br>no seu story</span>",
+      "texto": "Queremos conhecer as assistências da nossa região.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Monte seu",
+      "titulo2": "pedido no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "um",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Cliente chegou",
+          "*e a tela acabou?*"
+        ],
+        "texto": "Serviço perdido por falta de peça na bancada.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "PRIMEIRO PASSO",
+        "titulo": [
+          "Anote o que",
+          "*mais chega.*"
+        ],
+        "texto": "Os modelos que mais aparecem na sua bancada mostram o que pedir.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "ORGANIZE ASSIM",
+        "titulo": [
+          "3 passos",
+          "*na bancada:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Anote o que mais chega",
+          "Incell e OLED à parte",
+          "Peça antes de acabar"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Bancada abastecida,",
+          "*cliente atendido.*"
+        ],
+        "texto": "Menos serviço perdido e mais cliente voltando.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Monte seu pedido.",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
