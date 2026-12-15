@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "TROCA DE TELA",
+    "titulo1": "Som baixo",
+    "titulo2": "na ligação?",
+    "texto": "Depois da troca, o cliente não escuta direito. Confira o alto-falante do topo antes de fechar.",
+    "ilustracao": "pergunta",
+    "selos": [
+      "MALHA LIMPA",
+      "ALTO-FALANTE NO LUGAR",
+      "TESTE COM LIGAÇÃO"
+    ],
+    "rodape": "DISPLAYS, TAMPAS E COMPONENTES"
+  },
+  "stories": [
+    {
+      "etiqueta": "TERÇA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre uma reclamação que volta pro balcão: som baixo na ligação.",
+      "ilustracao": "tampas",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Cliente já",
+      "titulo2": "voltou por isso?",
+      "texto": "Trocou a tela e o cliente disse que não escuta na ligação? Responde no direct: já aconteceu ou nunca.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Ligação com",
+      "titulo2": "som baixo?",
+      "texto": "No post de hoje: 3 pontos para conferir antes de fechar o aparelho.",
+      "ilustracao": "lista",
+      "itens": [
+        "Malha limpa",
+        "Alto-falante no lugar",
+        "Teste com ligação"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Assistência",
+      "titulo2": "em Maceió?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Ou em Arapiraca,<br>Rio Largo, Penedo...<br><span style='color:#3D7BFF'>marca a gente<br>nos stories da<br>sua bancada</span>",
+      "texto": "Queremos conhecer quem faz o serviço em Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de",
+      "titulo2": "tela? Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tela",
+          "*e o som sumiu?*"
+        ],
+        "texto": "O cliente liga e quase não escuta a outra pessoa.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O MOTIVO MAIS COMUM",
+        "titulo": [
+          "Malha tampada",
+          "*ou fora do lugar.*"
+        ],
+        "texto": "Cola, sujeira ou malha esquecida na tela antiga abafam o som.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "CONFIRA ASSIM",
+        "titulo": [
+          "3 pontos",
+          "*antes de fechar:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Malha limpa",
+          "Alto-falante no lugar",
+          "Teste com ligação"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou a ligação,",
+          "*agora fecha.*"
+        ],
+        "texto": "Cliente escutando bem não volta reclamando.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
