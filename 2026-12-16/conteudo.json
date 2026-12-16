@@ -1,0 +1,123 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "NO BALCÃO",
+    "titulo1": "Entregou?",
+    "titulo2": "Teste junto.",
+    "texto": "A entrega também faz parte do serviço. Cliente que vê funcionando confia e volta.",
+    "ilustracao": "numero",
+    "numero": "3",
+    "numeroLegenda": "passos pra entregar<br>o iPhone sem retorno",
+    "selos": [
+      "APARELHO LIMPO",
+      "TESTE NA FRENTE",
+      "CLIENTE ORIENTADO"
+    ],
+    "rodape": "DISPLAYS, TAMPAS E COMPONENTES"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUARTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre a hora que o cliente pega o iPhone de volta.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você testa",
+      "titulo2": "com o cliente?",
+      "texto": "Na entrega, você liga e testa o iPhone na frente dele? Responde no direct: sempre ou às vezes.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Entrega sem",
+      "titulo2": "retorno",
+      "texto": "No post de hoje: 3 passos para entregar o aparelho com o cliente seguro.",
+      "ilustracao": "lista",
+      "itens": [
+        "Aparelho limpo",
+        "Teste na frente",
+        "Cliente orientado"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual",
+      "titulo2": "cidade você é?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Palmeira, Penedo...<br><span style='color:#3D7BFF'>responde no direct<br>e conta onde fica<br>sua bancada</span>",
+      "texto": "Queremos conhecer quem faz o serviço em Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Tela ou",
+      "titulo2": "tampa? Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tampas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Cliente voltou",
+          "*no mesmo dia?*"
+        ],
+        "texto": "Pegou o iPhone, foi embora e voltou com dúvida.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O QUE FALTOU",
+        "titulo": [
+          "Testar junto",
+          "*na entrega.*"
+        ],
+        "texto": "Ele não viu funcionando e saiu inseguro.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "NA ENTREGA",
+        "titulo": [
+          "3 passos",
+          "*no balcão:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Aparelho limpo",
+          "Teste na frente",
+          "Cliente orientado"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Viu funcionando,",
+          "*saiu confiando.*"
+        ],
+        "texto": "Entrega bem feita evita retorno no balcão.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
