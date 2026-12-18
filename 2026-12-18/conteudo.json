@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "ANTES DE PEDIR A TELA",
+    "titulo1": "Caiu na água?",
+    "titulo2": "Tela por último.",
+    "texto": "Umidade na placa faz a tela nova falhar. Primeiro o aparelho, depois a peça.",
+    "ilustracao": "tres",
+    "selos": [
+      "SEM LIGAR",
+      "PLACA LIMPA",
+      "TESTE ANTES"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEXTOU, ALAGOAS",
+      "titulo1": "Sextou,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é para o iPhone que chega molhado pedindo tela nova.",
+      "ilustracao": "tampas",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Chegou iPhone",
+      "titulo2": "molhado?",
+      "texto": "Quantos aparelhos que caíram na água chegam na sua bancada por semana? Responde no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Molhou? Tela",
+      "titulo2": "por último",
+      "texto": "No post de hoje: 3 passos antes de trocar a tela de um iPhone que caiu na água.",
+      "ilustracao": "lista",
+      "itens": [
+        "Não ligar",
+        "Limpar a placa",
+        "Testar antes"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um",
+      "titulo2": "amigo técnico",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Conhece um técnico<br>de Maceió ou Arapiraca?<br><span style='color:#3D7BFF'>compartilha esse<br>post com ele</span>",
+      "texto": "Dica boa é para passar pra frente.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de",
+      "titulo2": "tela? Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Caiu na água",
+          "*e a tela falhou?*"
+        ],
+        "texto": "Calma antes de pedir tela nova.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "Umidade",
+          "*na placa.*"
+        ],
+        "texto": "Tela nova em placa molhada pode falhar também.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "ANTES DA TELA",
+        "titulo": [
+          "3 passos",
+          "*primeiro:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Não ligar",
+          "Limpar a placa",
+          "Testar antes"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Placa seca,",
+          "*tela nova.*"
+        ],
+        "texto": "Aparelho tratado primeiro, peça depois.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
