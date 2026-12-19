@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "ANTES DE DESCARTAR",
+    "titulo1": "Tela antiga?",
+    "titulo2": "Não jogue ainda.",
+    "texto": "A tela que saiu ajuda a conferir a nova até o teste final.",
+    "ilustracao": "um",
+    "selos": [
+      "GUARDE A ANTIGA",
+      "COMPARE LADO A LADO",
+      "DESCARTE DEPOIS"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SÁBADO, ALAGOAS",
+      "titulo1": "Sábado na",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre a tela que sai do aparelho na troca.",
+      "ilustracao": "pecas",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você guarda",
+      "titulo2": "a tela antiga?",
+      "texto": "Na troca, você guarda a tela que saiu até testar a nova? Responde no direct: sempre ou nunca.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Tela antiga,",
+      "titulo2": "guarda!",
+      "texto": "No post de hoje: 3 motivos para não jogar a tela antiga fora na hora.",
+      "ilustracao": "lista",
+      "itens": [
+        "Guarde a antiga",
+        "Compare lado a lado",
+        "Descarte depois"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Onde fica",
+      "titulo2": "sua bancada?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Rio Largo, Penedo...<br><span style='color:#3D7BFF'>responde no direct<br>com a sua cidade</span>",
+      "texto": "Queremos conhecer quem faz o serviço em Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de",
+      "titulo2": "tela? Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tres",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Jogou a tela",
+          "*antiga fora?*"
+        ],
+        "texto": "E se a nova tiver alguma diferença?",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "Sem a antiga,",
+          "*sem comparar.*"
+        ],
+        "texto": "Flex, conector e peças do topo: a antiga mostra como era.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NA TROCA",
+        "titulo": [
+          "3 cuidados",
+          "*antes do lixo:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Guarde a antiga",
+          "Compare lado a lado",
+          "Descarte depois"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou e passou,",
+          "*agora descarta.*"
+        ],
+        "texto": "Tela nova conferida, cliente sem retorno.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
