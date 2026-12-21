@@ -1,0 +1,121 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "TAMPA TRASEIRA",
+    "titulo1": "Trocou a tampa?",
+    "titulo2": "Teste antes.",
+    "texto": "Confira o que fica perto dela antes de entregar.",
+    "ilustracao": "tampas",
+    "selos": [
+      "CARGA SEM FIO",
+      "CÂMERAS E FLASH",
+      "MICROFONE TRASEIRO"
+    ],
+    "rodape": "TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEGUNDA, ALAGOAS",
+      "titulo1": "Boa semana,",
+      "titulo2": "técnico!",
+      "texto": "Hoje a dica é sobre o teste depois da troca de tampa.",
+      "ilustracao": "tampas",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você testa a",
+      "titulo2": "carga sem fio?",
+      "texto": "Depois de trocar a tampa, você testa a carga sem fio antes de entregar? Responde no direct: sempre ou às vezes.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Trocou a tampa?",
+      "titulo2": "Teste isso.",
+      "texto": "No post de hoje: 3 testes antes de entregar o aparelho.",
+      "ilustracao": "lista",
+      "itens": [
+        "Carga sem fio",
+        "Câmeras e flash",
+        "Microfone traseiro"
+      ],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>manda sua cidade<br>no direct</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de",
+      "titulo2": "tampa? Chama.",
+      "texto": "Tampas traseiras, displays e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tampa",
+          "*e o cliente voltou?*"
+        ],
+        "texto": "Faltou um teste antes de entregar.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "Perto da tampa",
+          "*tem mais peça.*"
+        ],
+        "texto": "Bobina de carga, câmeras, flash e microfone ficam ali.",
+        "visual": "tampas"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "3 testes",
+          "*antes de entregar:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Carga sem fio",
+          "Câmeras e flash",
+          "Microfone traseiro"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Testou tudo,",
+          "*agora entrega.*"
+        ],
+        "texto": "Tampa nova e aparelho funcionando.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tampa?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Tampas, displays e componentes para iPhone"
+    }
+  }
+}
