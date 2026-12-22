@@ -1,0 +1,123 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "DIAGNÓSTICO",
+    "titulo1": "Antes de abrir,",
+    "titulo2": "pergunte.",
+    "texto": "Três perguntas ao cliente que evitam surpresa na bancada.",
+    "ilustracao": "numero",
+    "numero": "3",
+    "numeroLegenda": "perguntas antes<br>de abrir o iPhone",
+    "selos": [
+      "CAIU OU MOLHOU?",
+      "JÁ FOI ABERTO?",
+      "O QUE PAROU PRIMEIRO?"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "TERÇA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Hoje a dica é sobre a conversa com o cliente antes de abrir o aparelho.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você pergunta",
+      "titulo2": "antes de abrir?",
+      "texto": "Antes de abrir o iPhone, você pergunta se caiu, molhou ou já foi aberto? Responde no direct: sempre ou às vezes.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Antes de abrir,",
+      "titulo2": "pergunte isso.",
+      "texto": "No post de hoje: 3 perguntas que evitam surpresa na bancada.",
+      "ilustracao": "lista",
+      "itens": [
+        "Caiu ou molhou?",
+        "Já foi aberto?",
+        "O que parou primeiro?"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Assistência em",
+      "titulo2": "Maceió?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Palmeira, Penedo...<br><span style='color:#3D7BFF'>marca a gente<br>nos seus stories</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de",
+      "titulo2": "tela? Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Abriu o iPhone",
+          "*e veio surpresa?*"
+        ],
+        "texto": "Faltou conversar com o cliente antes.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "O cliente sabe",
+          "*o que aconteceu.*"
+        ],
+        "texto": "Queda, água ou outra abertura mudam o diagnóstico.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NO BALCÃO",
+        "titulo": [
+          "3 perguntas",
+          "*antes de abrir:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Caiu ou molhou?",
+          "Já foi aberto?",
+          "O que parou primeiro?"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Perguntou antes,",
+          "*abriu tranquilo.*"
+        ],
+        "texto": "Diagnóstico certo, peça certa.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
