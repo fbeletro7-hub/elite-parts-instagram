@@ -1,0 +1,121 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "VÉSPERA DE NATAL",
+    "titulo1": "Caiu na ceia?",
+    "titulo2": "Confira 3 pontos.",
+    "texto": "Queda na festa quase nunca quebra uma peça só.",
+    "ilustracao": "pecas",
+    "selos": [
+      "TELA TRINCADA",
+      "TAMPA TRASEIRA",
+      "LENTE DA CÂMERA"
+    ],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUINTA, ALAGOAS",
+      "titulo1": "Feliz véspera,",
+      "titulo2": "bancada!",
+      "texto": "Dia de ceia e de iPhone caindo no chão. Hoje a dica é para o orçamento sair completo.",
+      "ilustracao": "tampas",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já atendeu",
+      "titulo2": "no Natal?",
+      "texto": "Já chegou iPhone quebrado na sua assistência em pleno fim de ano? Responde no direct: sempre, às vezes ou nunca.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Caiu na festa?",
+      "titulo2": "Olhe 3 pontos.",
+      "texto": "No post de hoje: o que conferir antes de passar o orçamento.",
+      "ilustracao": "lista",
+      "itens": [
+        "Tela trincada",
+        "Tampa traseira",
+        "Lente da câmera"
+      ],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um",
+      "titulo2": "técnico de AL",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Aquele colega de<br>Maceió ou do interior<br><span style='color:#3D7BFF'>que vai atender<br>muito neste fim de ano</span>",
+      "texto": "Compartilha o post de hoje com ele.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Tela ou tampa?",
+      "titulo2": "Chama.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "O iPhone caiu",
+          "*na ceia de Natal?*"
+        ],
+        "texto": "Vai chegar na sua bancada essa semana.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O PROBLEMA",
+        "titulo": [
+          "A tela trincada",
+          "*é só o começo.*"
+        ],
+        "texto": "Queda forte costuma pegar mais de uma peça.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NO BALCÃO",
+        "titulo": [
+          "3 pontos para",
+          "*olhar antes:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Tela trincada",
+          "Tampa traseira",
+          "Lente da câmera"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Olhou tudo,",
+          "*orçamento certo.*"
+        ],
+        "texto": "Sem surpresa para você e para o cliente.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
