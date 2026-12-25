@@ -1,0 +1,121 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "DIA DE NATAL",
+    "titulo1": "Ganhou iPhone?",
+    "titulo2": "O antigo é serviço.",
+    "texto": "O aparelho que ficou de lado volta para a bancada.",
+    "ilustracao": "lista",
+    "itens": [
+      "Tela nova",
+      "Tampa nova",
+      "Aparelho renovado"
+    ],
+    "selos": [],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEXTA, ALAGOAS",
+      "titulo1": "Feliz Natal,",
+      "titulo2": "bancada!",
+      "texto": "Obrigado a cada técnico de Alagoas que confia na Elite Parts. Hoje a dica é sobre o iPhone que sobrou do presente.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "O cliente",
+      "titulo2": "ganhou outro?",
+      "texto": "Quando o cliente troca de iPhone, o antigo volta para você consertar? Responde no direct: sempre, às vezes ou nunca.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "O iPhone antigo",
+      "titulo2": "vira serviço.",
+      "texto": "No post de hoje: como oferecer a renovação do aparelho que ficou na gaveta.",
+      "ilustracao": "pecas",
+      "selos": [
+        "TELA",
+        "TAMPA"
+      ],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>Conta no direct<br>de onde é sua bancada</span>",
+      "texto": "Queremos conhecer os técnicos de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Tela ou tampa?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tampas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Ganhou iPhone",
+          "*no Natal?*"
+        ],
+        "texto": "E o antigo, vai ficar na gaveta?",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "A OPORTUNIDADE",
+        "titulo": [
+          "Tela trincada,",
+          "*traseira riscada.*"
+        ],
+        "texto": "Do jeito que está, ninguém quer usar.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NO BALCÃO",
+        "titulo": [
+          "Ofereça a",
+          "*renovação:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Tela nova",
+          "Tampa nova",
+          "Teste completo"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Aparelho renovado,",
+          "*serviço na bancada.*"
+        ],
+        "texto": "O iPhone volta a ser usado e você ganha o serviço.",
+        "visual": "celular"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
