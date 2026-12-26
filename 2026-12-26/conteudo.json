@@ -1,0 +1,122 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "NA ENTREGA",
+    "titulo1": "Tela nova?",
+    "titulo2": "Oriente o cliente.",
+    "texto": "Trinta segundos no balcão evitam que a tela volte quebrada.",
+    "ilustracao": "tres",
+    "selos": [
+      "PELÍCULA",
+      "CAPINHA",
+      "SEM CALOR"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SÁBADO, ALAGOAS",
+      "titulo1": "Bom sábado,",
+      "titulo2": "bancada!",
+      "texto": "Depois do Natal, muito iPhone chega com tela trincada. Hoje a dica é sobre o que falar na hora de entregar.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você orienta",
+      "titulo2": "o cliente?",
+      "texto": "Na entrega, você fala de película e capinha? Responde no direct: sempre, às vezes ou nunca.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 dicas para",
+      "titulo2": "a entrega.",
+      "texto": "No post de hoje: o que falar ao cliente para a tela nova durar mais.",
+      "ilustracao": "lista",
+      "itens": [
+        "Película",
+        "Capinha",
+        "Sem calor"
+      ],
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Assistência",
+      "titulo2": "em Maceió?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Marca a gente<br>nos seus stories<br><span style='color:#3D7BFF'>e conta de qual cidade<br>de Alagoas você é</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tela",
+          "*e voltou quebrada?*"
+        ],
+        "texto": "Uma semana depois, o cliente está de volta.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "O QUE FALTOU",
+        "titulo": [
+          "Faltou",
+          "*orientar na entrega.*"
+        ],
+        "texto": "O cliente não sabe como proteger a tela nova.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "NO BALCÃO",
+        "titulo": [
+          "Fale das",
+          "*3 proteções:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Película de vidro",
+          "Capinha com borda",
+          "Longe do calor"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Cliente orientado,",
+          "*tela que dura.*"
+        ],
+        "texto": "Trinta segundos de conversa evitam retrabalho.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
