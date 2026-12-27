@@ -1,0 +1,123 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "IPHONE 7, 8 E SE",
+    "titulo1": "Trocou a tela?",
+    "titulo2": "Leve o botão Home.",
+    "texto": "O Touch ID é casado com a placa. Botão de outra peça não lê a digital.",
+    "ilustracao": "pergunta",
+    "selos": [
+      "BOTÃO ORIGINAL",
+      "FLEX SEM DOBRA",
+      "TESTE A DIGITAL"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE",
+    "tamanhoTitulo": 64
+  },
+  "stories": [
+    {
+      "etiqueta": "DOMINGO, ALAGOAS",
+      "titulo1": "Bom domingo,",
+      "titulo2": "técnico!",
+      "texto": "Ainda chega muito iPhone com botão Home na bancada. Hoje a dica é sobre o Touch ID na troca de tela.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Ainda chega",
+      "titulo2": "iPhone 8 aí?",
+      "texto": "Na sua bancada ainda aparece iPhone com botão Home? Responde no direct: muito, pouco ou quase nada.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 cuidados com",
+      "titulo2": "o botão Home.",
+      "texto": "No post de hoje: como trocar a tela sem perder o Touch ID do cliente.",
+      "ilustracao": "lista",
+      "itens": [
+        "Botão original",
+        "Flex sem dobra",
+        "Teste a digital"
+      ],
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Conhece um",
+      "titulo2": "técnico de AL?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Marca ele aqui<br>e compartilha<br><span style='color:#3D7BFF'>o post de hoje<br>com a bancada dele</span>",
+      "texto": "Dica boa é para passar para frente.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tampas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tela",
+          "*e o Touch ID parou?*"
+        ],
+        "texto": "O cliente volta reclamando da digital.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "O botão é casado",
+          "*com a placa.*"
+        ],
+        "texto": "Botão de outra peça não lê a digital.",
+        "visual": "celular"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "Siga os",
+          "*3 cuidados:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Botão original",
+          "Flex sem dobra",
+          "Teste a digital"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Botão original,",
+          "*digital funcionando.*"
+        ],
+        "texto": "Testou antes de colar, entrega tranquilo.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
