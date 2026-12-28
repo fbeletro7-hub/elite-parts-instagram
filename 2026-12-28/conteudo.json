@@ -1,0 +1,124 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "ORGANIZAÇÃO",
+    "titulo1": "Anote cada",
+    "titulo2": "serviço feito.",
+    "texto": "Quando o cliente volta, você sabe na hora o que foi trocado.",
+    "ilustracao": "numero",
+    "numero": "3",
+    "numeroLegenda": "anotações em<br>cada serviço",
+    "selos": [
+      "MODELO E PEÇA",
+      "DATA DA TROCA",
+      "TESTES FEITOS"
+    ],
+    "rodape": "DISPLAYS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEGUNDA, ALAGOAS",
+      "titulo1": "Boa semana,",
+      "titulo2": "bancada!",
+      "texto": "Última semana do ano. Hoje a dica é simples e evita muita discussão no balcão.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Você anota",
+      "titulo2": "os serviços?",
+      "texto": "Caderno, planilha ou de cabeça? Responde no direct como você controla os serviços da bancada.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 anotações",
+      "titulo2": "por serviço.",
+      "texto": "No post de hoje: o que anotar em cada troca para não ficar sem resposta quando o cliente voltar.",
+      "ilustracao": "lista",
+      "itens": [
+        "Modelo e peça",
+        "Data da troca",
+        "Testes feitos"
+      ],
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>manda sua cidade<br>no direct</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Tela ou tampa?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Cliente voltou",
+          "*e você não lembra?*"
+        ],
+        "texto": "Qual peça foi? Quando foi? Fica sem resposta.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Sem anotação,",
+          "*vira discussão.*"
+        ],
+        "texto": "De cabeça, a bancada cheia apaga tudo.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "NA BANCADA",
+        "titulo": [
+          "Anote sempre",
+          "*3 coisas:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Modelo e peça",
+          "Data da troca",
+          "Testes feitos"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Serviço anotado,",
+          "*balcão tranquilo.*"
+        ],
+        "texto": "O cliente voltou, você já sabe o que foi feito.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Tela ou tampa?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
