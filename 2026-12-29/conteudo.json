@@ -1,0 +1,123 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "ORÇAMENTO NO WHATSAPP",
+    "titulo1": "Orçamento certo?",
+    "titulo2": "Peça 3 coisas.",
+    "texto": "Antes de passar o valor, saiba exatamente o que vai chegar na bancada.",
+    "ilustracao": "lista",
+    "itens": [
+      "Modelo do iPhone",
+      "Foto do estrago",
+      "Liga e tem imagem?"
+    ],
+    "selos": [],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "TERÇA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "técnico!",
+      "texto": "Fim de ano, muito cliente chamando no WhatsApp. Hoje a dica é sobre orçamento.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Já passou valor",
+      "titulo2": "e mudou depois?",
+      "texto": "O cliente falou que era só a tela e era mais coisa? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Orçamento",
+      "titulo2": "sem surpresa.",
+      "texto": "No post de hoje: as 3 coisas para pedir ao cliente antes de passar o valor.",
+      "ilustracao": "lista",
+      "itens": [
+        "Modelo do iPhone",
+        "Foto do estrago",
+        "Liga e tem imagem?"
+      ],
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Assistência",
+      "titulo2": "em Maceió?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Ou em Arapiraca,<br>Penedo, Palmeira...<br><span style='color:#3D7BFF'>marca a gente<br>no seu story</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Passou o valor",
+          "*e teve que mudar?*"
+        ],
+        "texto": "O cliente disse que era só a tela.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Valor no escuro",
+          "*vira prejuízo.*"
+        ],
+        "texto": "Sem ver o aparelho, o valor sai errado.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "NO WHATSAPP",
+        "titulo": [
+          "Peça antes",
+          "*3 coisas:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Modelo do iPhone",
+          "Foto do estrago",
+          "Liga e tem imagem?"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Orçamento certo,",
+          "*cliente confiante.*"
+        ],
+        "texto": "O valor que você passou é o valor que fica.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
