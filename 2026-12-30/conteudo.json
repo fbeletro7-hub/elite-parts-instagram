@@ -1,0 +1,122 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "BANCADA EM DIA",
+    "titulo1": "Fim de ano?",
+    "titulo2": "Revise a bancada.",
+    "texto": "Ferramenta gasta é tela trincada e parafuso espanado.",
+    "ilustracao": "tres",
+    "selos": [
+      "CHAVES",
+      "PALHETAS E VENTOSA",
+      "ÁLCOOL ISOPROPÍLICO"
+    ],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUARTA, ALAGOAS",
+      "titulo1": "Bom dia,",
+      "titulo2": "bancada!",
+      "texto": "Penúltimo dia do ano. Hoje a dica é sobre as ferramentas que você usa todo dia.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Há quanto tempo",
+      "titulo2": "você usa a chave?",
+      "texto": "Já espanou parafuso por causa de chave gasta? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Bancada",
+      "titulo2": "revisada.",
+      "texto": "No post de hoje: 3 coisas para conferir antes de começar o ano.",
+      "ilustracao": "lista",
+      "itens": [
+        "Chaves sem desgaste",
+        "Palhetas e ventosa",
+        "Álcool isopropílico"
+      ],
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Rio Largo, Penedo...<br><span style='color:#3D7BFF'>responde no<br>direct</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela?",
+      "titulo2": "Chama no Whats.",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Espanou o parafuso",
+          "*na hora de fechar?*"
+        ],
+        "texto": "Às vezes o problema está na sua mão.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Ferramenta gasta",
+          "*estraga o serviço.*"
+        ],
+        "texto": "Chave sem ponta e palheta torta trincam a tela.",
+        "visual": "rachada"
+      },
+      {
+        "etiqueta": "ANTES DE JANEIRO",
+        "titulo": [
+          "Revise",
+          "*3 coisas:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Chaves sem desgaste",
+          "Palhetas e ventosa",
+          "Álcool isopropílico"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Bancada revisada,",
+          "*ano tranquilo.*"
+        ],
+        "texto": "Ferramenta boa é menos retrabalho.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
