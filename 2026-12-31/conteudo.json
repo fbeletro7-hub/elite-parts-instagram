@@ -1,0 +1,124 @@
+{
+  "estilo": "escuro",
+  "feed": {
+    "etiqueta": "BANCADA 2027",
+    "titulo1": "Ano novo?",
+    "titulo2": "3 metas na bancada.",
+    "texto": "Menos retrabalho e mais cliente voltando só para indicar.",
+    "ilustracao": "numero",
+    "numero": "3",
+    "numeroLegenda": "Testar antes de colar.<br>Anotar cada serviço.<br>Pedido certo de primeira.",
+    "selos": [
+      "TESTE ANTES",
+      "SERVIÇO ANOTADO",
+      "PEDIDO CERTO"
+    ],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "QUINTA, ALAGOAS",
+      "titulo1": "Último dia",
+      "titulo2": "do ano!",
+      "texto": "Obrigado a cada técnico de Alagoas que acompanhou a gente em 2026.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Qual a sua meta",
+      "titulo2": "para 2027?",
+      "texto": "Mais serviço, bancada nova, menos retrabalho? Conta no direct.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "3 metas",
+      "titulo2": "para 2027.",
+      "texto": "No post de hoje: o que levar para a bancada no ano novo.",
+      "ilustracao": "lista",
+      "itens": [
+        "Testar antes de colar",
+        "Anotar cada serviço",
+        "Pedido certo de primeira"
+      ],
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "Marca um amigo",
+      "titulo2": "técnico de AL.",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Palmeira, Penedo...<br><span style='color:#3D7BFF'>compartilha o<br>post de hoje</span>",
+      "texto": "Leve as metas para a bancada do seu colega também.",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Feliz 2027,",
+      "titulo2": "bancada!",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "tampas",
+      "botao": "LINK NA BIO",
+      "estilo": "escuro"
+    }
+  ],
+  "reel": {
+    "estilo": "claro",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Vai repetir 2026",
+          "*na bancada?*"
+        ],
+        "texto": "Retrabalho e cliente voltando com reclamação.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O QUE PESOU",
+        "titulo": [
+          "Pular teste",
+          "*custa caro.*"
+        ],
+        "texto": "Tela colada sem testar volta para a bancada.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "PARA 2027",
+        "titulo": [
+          "Leve",
+          "*3 metas:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Testar antes de colar",
+          "Anotar cada serviço",
+          "Pedido certo de primeira"
+        ]
+      },
+      {
+        "etiqueta": "FELIZ ANO NOVO",
+        "titulo": [
+          "Bancada organizada,",
+          "*ano de serviço.*"
+        ],
+        "texto": "Menos retrabalho, mais indicação.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
