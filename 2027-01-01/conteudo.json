@@ -1,0 +1,122 @@
+{
+  "estilo": "azul",
+  "feed": {
+    "etiqueta": "VERÃO EM ALAGOAS",
+    "titulo1": "Voltou da praia?",
+    "titulo2": "Areia no iPhone.",
+    "texto": "Antes de trocar peça, confira onde a areia gosta de parar.",
+    "ilustracao": "tres",
+    "selos": [
+      "CONECTOR DE CARGA",
+      "MALHA DO ALTO-FALANTE",
+      "LENTE DA CÂMERA"
+    ],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SEXTA, 1º DE JANEIRO",
+      "titulo1": "Feliz 2027,",
+      "titulo2": "bancada!",
+      "texto": "Primeiro dia do ano. Que seja de muito serviço bem feito em Alagoas.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "Réveillon",
+      "titulo2": "na praia?",
+      "texto": "Já chegou iPhone com areia na sua bancada? Responda SIM ou NÃO.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "Areia no",
+      "titulo2": "iPhone.",
+      "texto": "No post de hoje: 3 lugares para olhar antes de trocar peça.",
+      "ilustracao": "lista",
+      "itens": [
+        "Conector de carga",
+        "Malha do alto-falante",
+        "Lente da câmera"
+      ],
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "TÉCNICO DE ALAGOAS",
+      "titulo1": "De qual cidade",
+      "titulo2": "você atende?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Maceió, Arapiraca,<br>Penedo, Rio Largo...<br><span style='color:#3D7BFF'>responda no<br>direct</span>",
+      "texto": "Queremos conhecer as bancadas de Alagoas em 2027.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela",
+      "titulo2": "ou tampa?",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "claro"
+    }
+  ],
+  "reel": {
+    "estilo": "escuro",
+    "musica": "b",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Voltou da praia",
+          "*e parou de carregar?*"
+        ],
+        "texto": "Nem sempre é peça com defeito.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Areia entra",
+          "*onde tem abertura.*"
+        ],
+        "texto": "Conector, malha do som e câmera.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "ANTES DE TROCAR",
+        "titulo": [
+          "Confira",
+          "*3 lugares:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Conector de carga",
+          "Malha do alto-falante",
+          "Lente da câmera"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Diagnóstico certo,",
+          "*peça certa.*"
+        ],
+        "texto": "Limpou, testou e aí decide a troca.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
