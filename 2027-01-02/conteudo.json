@@ -1,0 +1,122 @@
+{
+  "estilo": "claro",
+  "feed": {
+    "etiqueta": "EDUCAÇÃO TÉCNICA",
+    "titulo1": "True Tone sumiu",
+    "titulo2": "depois da troca?",
+    "texto": "Não é defeito da tela nova. Faltou passar os dados da tela original.",
+    "ilustracao": "pergunta",
+    "selos": [
+      "LEIA A TELA ANTIGA",
+      "USE O PROGRAMADOR",
+      "TESTE NOS AJUSTES"
+    ],
+    "rodape": "DISPLAYS E TAMPAS PARA IPHONE"
+  },
+  "stories": [
+    {
+      "etiqueta": "SÁBADO, 2 DE JANEIRO",
+      "titulo1": "Bom sábado,",
+      "titulo2": "bancada!",
+      "texto": "Primeiro sábado de 2027. Bora fechar a semana com serviço bem feito em Alagoas.",
+      "ilustracao": "um",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "RESPONDE AQUI",
+      "titulo1": "O cliente já",
+      "titulo2": "reclamou disso?",
+      "texto": "Trocou a tela e o True Tone sumiu dos Ajustes. Já aconteceu aí? SIM ou NÃO.",
+      "ilustracao": "pergunta",
+      "selos": [],
+      "estilo": "azul"
+    },
+    {
+      "etiqueta": "POST NOVO NO FEED",
+      "titulo1": "True Tone",
+      "titulo2": "de volta.",
+      "texto": "No post de hoje: 3 passos para não perder o True Tone na troca.",
+      "ilustracao": "lista",
+      "itens": [
+        "Leia a tela antiga",
+        "Use o programador",
+        "Teste nos Ajustes"
+      ],
+      "selos": [],
+      "estilo": "claro"
+    },
+    {
+      "etiqueta": "ASSISTÊNCIA EM ALAGOAS",
+      "titulo1": "Atende em",
+      "titulo2": "Maceió?",
+      "ilustracao": "nenhuma",
+      "destaque": "<br><br>Marca a gente<br>nos stories da<br>sua bancada.<br><span style='color:#3D7BFF'>bora se conhecer!</span>",
+      "texto": "Queremos conhecer as assistências de Maceió e do interior.",
+      "selos": [],
+      "estilo": "escuro"
+    },
+    {
+      "etiqueta": "WHATSAPP",
+      "titulo1": "Precisa de tela",
+      "titulo2": "para iPhone?",
+      "texto": "Displays, tampas traseiras e componentes para iPhone. Atendimento pelo WhatsApp, link da bio.",
+      "ilustracao": "pecas",
+      "botao": "LINK NA BIO",
+      "estilo": "azul"
+    }
+  ],
+  "reel": {
+    "estilo": "azul",
+    "musica": "a",
+    "cenas": [
+      {
+        "etiqueta": "TÉCNICO, ATENÇÃO",
+        "titulo": [
+          "Trocou a tela",
+          "*e o True Tone sumiu?*"
+        ],
+        "texto": "A tela nova não é o problema.",
+        "visual": "pergunta"
+      },
+      {
+        "etiqueta": "O MOTIVO",
+        "titulo": [
+          "Os dados ficam",
+          "*na tela original.*"
+        ],
+        "texto": "Sem passar os dados, o ajuste some.",
+        "visual": "erro"
+      },
+      {
+        "etiqueta": "NA TROCA",
+        "titulo": [
+          "Faça em",
+          "*3 passos:*"
+        ],
+        "visual": "lista",
+        "itens": [
+          "Leia a tela antiga",
+          "Use o programador",
+          "Teste nos Ajustes"
+        ]
+      },
+      {
+        "etiqueta": "DICA FINAL",
+        "titulo": [
+          "Dados passados,",
+          "*True Tone de volta.*"
+        ],
+        "texto": "Testou e apareceu? Agora entrega.",
+        "visual": "check"
+      }
+    ],
+    "final": {
+      "titulo": [
+        "Precisa de tela?",
+        "*Chama no Whats.*"
+      ],
+      "sub": "Displays, tampas e componentes para iPhone"
+    }
+  }
+}
